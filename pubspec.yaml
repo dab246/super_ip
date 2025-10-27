@@ -1,0 +1,25 @@
+name: super_ip
+version: 0.1.0
+description: >
+  A modern Dart package for working with the IP protocol stack (IPv4, IPv6, ICMP, TCP, UDP),
+  updated for Dart 3.8 with improved type safety and null-safety support.
+
+repository: https://github.com/dab246/super_ip
+homepage: https://github.com/dab246/super_ip
+issue_tracker: https://github.com/dab246/super_ip/issues
+topics:
+  - ip
+  - network
+  - ipv4
+  - ipv6
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  meta: ^1.15.0
+  super_raw: ^0.1.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0

@@ -1,0 +1,48 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  strong-mode:
+    implicit-casts: false
+    implicit-dynamic: false
+
+  errors:
+    # Treat warnings as errors during development
+    missing_required_param: error
+    missing_return: error
+    dead_code: error
+    unused_import: warning
+    unused_local_variable: warning
+    todo: info
+    prefer_const_constructors: warning
+    avoid_print: info
+
+linter:
+  rules:
+    # --- Core Dart conventions ---
+    always_declare_return_types: true
+    always_put_control_body_on_new_line: true
+    avoid_bool_literals_in_conditional_expressions: true
+    avoid_empty_else: true
+    avoid_field_initializers_in_const_classes: true
+    avoid_returning_null_for_void: true
+    avoid_unused_constructor_parameters: true
+    cascade_invocations: true
+    curly_braces_in_flow_control_structures: true
+    directives_ordering: true
+    empty_constructor_bodies: true
+    flutter_style_todos: true
+    join_return_with_assignment: true
+    lines_longer_than_80_chars: false
+    omit_local_variable_types: false
+    prefer_final_fields: true
+    prefer_final_locals: true
+    prefer_relative_imports: true
+    prefer_single_quotes: true
+    sort_constructors_first: true
+    sort_unnamed_constructors_first: true
+    type_annotate_public_apis: true
+    unawaited_futures: true
+    use_key_in_widget_constructors: true
+    unnecessary_late: true
+    unnecessary_parenthesis: true
+    use_super_parameters: true

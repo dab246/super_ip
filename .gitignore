@@ -1,0 +1,64 @@
+# ----------------------------
+# Dart & Flutter build outputs
+# ----------------------------
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# ----------------------------
+# IntelliJ / Android Studio
+# ----------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ----------------------------
+# VSCode
+# ----------------------------
+.vscode/
+.history/
+
+# ----------------------------
+# macOS
+# ----------------------------
+.DS_Store
+
+# ----------------------------
+# Linux / Windows
+# ----------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ----------------------------
+# Logs & temp files
+# ----------------------------
+*.log
+*.tmp
+*.swp
+
+# ----------------------------
+# Coverage & reports
+# ----------------------------
+coverage/
+test_output/
+reports/
+
+# ----------------------------
+# Generated documentation
+# ----------------------------
+doc/api/
+
+# ----------------------------
+# Optional: GitHub Actions cache
+# ----------------------------
+.github/workflows/*.cache
+
+# ----------------------------
+# Packages (avoid committing generated archives)
+# ----------------------------
+*.tgz
+*.zip
+*.tar.gz
